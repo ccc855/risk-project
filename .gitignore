@@ -1,0 +1,17 @@
+# ---- 数据文件（体积大，按 README 第 3 节从 Kaggle 重新获取）----
+data/*.csv
+
+# ---- 模型与中间产物（可重跑生成）----
+model/out/*.csv
+model/out/*.pkl
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
