@@ -158,10 +158,4 @@ FROM cust_info c
 JOIN loan_acct a ON a.cust_id = c.cust_id
 LEFT JOIN repay_agg r ON r.cust_id = c.cust_id
 LEFT JOIN od_max m ON m.cust_id = c.cust_id
-LEFT JOIN txn_agg t ON t.cust_id = c.cust_id
-
-	
-
-	
-	
-			    
+LEFT JOIN txn_agg t ON t.cust_id = c.cust_id;
